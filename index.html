@@ -20,20 +20,6 @@
           </div>
         </div>
 
-        <div class="w-full">
-  <p class="flex justify-end gap-1">
-    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full border border-gray-400 bg-transparent text-gray-400 hover:bg-[#f35588] hover:text-white hover:border-[#f35588] transition-colors duration-300 focus:outline-none focus:ring-0 [&>svg]:w-4 [&>svg]:h-4" aria-label="Facebook">
-      <i data-lucide="facebook"></i>
-    </a>
-    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full border border-gray-400 bg-transparent text-gray-400 hover:bg-[#f35588] hover:text-white hover:border-[#f35588] transition-colors duration-300 focus:outline-none focus:ring-0 [&>svg]:w-4 [&>svg]:h-4" aria-label="X">
-      <i data-lucide="x"></i>
-    </a>
-  </p>
-</div>
-
-
-
-  
 
         <!-- Card contenedor -->
         <div class="flex justify-center">
@@ -58,6 +44,16 @@
                   </div>
 
                   <!-- Iconos de redes sociales -->
+                <div class="w-full">
+                    <p class="flex justify-end gap-1">
+                      <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full border border-gray-400 bg-transparent text-gray-400 hover:bg-[#f35588] hover:text-white hover:border-[#f35588] transition-colors duration-300 focus:outline-none focus:ring-0 [&>svg]:w-4 [&>svg]:h-4" aria-label="Facebook">
+                        <i data-lucide="facebook"></i>
+                           </a>
+    <a href="#" class="flex items-center justify-center w-10 h-10 rounded-full border border-gray-400 bg-transparent text-gray-400 hover:bg-[#f35588] hover:text-white hover:border-[#f35588] transition-colors duration-300 focus:outline-none focus:ring-0 [&>svg]:w-4 [&>svg]:h-4" aria-label="X">
+      <i data-lucide="x"></i>
+    </a>
+  </p>
+</div>
                    
                   
                 </div>
@@ -97,11 +93,16 @@
         </div>
       </div>
     </section>
+
     
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+    lucide.createIcons();
+  </script>
+  
 
   </body>
 </html>
